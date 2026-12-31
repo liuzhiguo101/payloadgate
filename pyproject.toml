@@ -1,0 +1,66 @@
+[project]
+name = "payloadgate"
+version = "0.1.0"
+description = "Air-Gapped, Zero-Key, Deterministic Smart Contract Deployment Bytecode Analysis & Transaction Payload Security Engine"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE*"]
+requires-python = ">=3.10"
+authors = [
+    { name = "PayloadGate Contributors" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance"
+]
+dependencies = [
+    "typer>=0.9.0",
+    "pydantic>=2.0.0",
+    "base58>=2.1.0",
+    "rich>=13.0.0",
+    "mcp>=1.0.0",
+    "eth-abi>=5.0.0",
+    "eth-utils>=4.0.0",
+    "cbor2>=5.6.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/liuzhiguo101/payloadgate"
+Repository = "https://github.com/liuzhiguo101/payloadgate"
+Issues = "https://github.com/liuzhiguo101/payloadgate/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ruff>=0.1.0",
+    "mypy>=1.0.0"
+]
+
+[project.scripts]
+payloadgate = "payloadgate.cli:app"
+payloadgate-mcp = "payloadgate.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["payloadgate*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
