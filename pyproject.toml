@@ -1,6 +1,6 @@
 [project]
 name = "payloadgate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Air-Gapped, Zero-Key, Deterministic Smart Contract Deployment Bytecode Analysis & Transaction Payload Security Engine"
 readme = "README.md"
 license = "Apache-2.0"

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.liuzhiguo101/payloadgate",
+  "description": "Audit smart contract deployment bytecode and catch malicious token approvals before signing.",
+  "repository": {
+    "url": "https://github.com/liuzhiguo101/payloadgate",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "payloadgate",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp",
+          "description": "Start the PayloadGate stdio MCP server"
+        }
+      ]
+    }
+  ]
+}
