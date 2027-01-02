@@ -11,7 +11,9 @@ third-party RPCs or APIs.
 ---
 
 
-![payloadgate CLI Demo](https://raw.https://githubusercontent.compayloadgate/main/docs/demo.png)
+
+![payloadgate CLI Demo](https://raw.githubusercontent.com/liuzhiguo101/payloadgate/main/docs/demo.png)
+
 
 ## 📦 Installation
 
